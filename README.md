@@ -11,6 +11,6 @@ Assistente virtual desenvolvido com Inteligência Artificial para recomendar res
 
 ## Como Executar Localmente
 1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/seu-usuario/assistente-gastronomico-recife.git](https://github.com/seu-usuario/assistente-gastronomico-recife.git)
-   cd assistente-gastronomico-recife
+  Bash
+git clone https://github.com/Cauis15/assistente_gastronomico_recife.git
+cd assistente_gastronomico_recife
