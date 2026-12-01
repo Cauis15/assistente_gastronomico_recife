@@ -1,0 +1,56 @@
+[
+  {
+    "nome": "Parraxaxá",
+    "bairro": "Boa Viagem",
+    "culinaria": "Regional Nordestina",
+    "faixa_preco": "$$ (R$ 50 - R$ 90)",
+    "ambiente": "Familiar, temático, buffet por quilo",
+    "destaques": ["Carne de sol na nata", "Cartola", "Buffet variado"],
+    "restricoes": ["Opções vegetarianas no buffet"]
+  },
+  {
+    "nome": "Chiwake",
+    "bairro": "Espinheiro",
+    "culinaria": "Peruana / Nikkei",
+    "faixa_preco": "$$$ (R$ 100 - R$ 160)",
+    "ambiente": "Sofisticado, romântico, ideal para jantar",
+    "destaques": ["Ceviche clássico", "Arroz com pato", "Pisco Sour"],
+    "restricoes": ["Opções sem glúten"]
+  },
+  {
+    "nome": "Entre Amigos - O Bode",
+    "bairro": "Boa Viagem",
+    "culinaria": "Regional / Carnes",
+    "faixa_preco": "$$$ (R$ 90 - R$ 150)",
+    "ambiente": "Amplo, animado, ótimo para grupos e famílias",
+    "destaques": ["Bode guisado", "Arrumadinho", "Chopp gelado"],
+    "restricoes": ["Menu kids"]
+  },
+  {
+    "nome": "Cá-Já",
+    "bairro": "Aflitos",
+    "culinaria": "Contemporânea / Brasileira",
+    "faixa_preco": "$$$ (R$ 90 - R$ 140)",
+    "ambiente": "Aconchegante, arborizado, descolado",
+    "destaques": ["Arroz de polvo", "Dadinho de tapioca", "Drinks autorais"],
+    "restricoes": ["Opções vegetarianas e veganas"]
+  },
+  {
+    "nome": "Burguer do Nando",
+    "bairro": "Casa Forte",
+    "culinaria": "Hambúrguer Artesanal",
+    "faixa_preco": "$ (R$ 30 - R$ 55)",
+    "ambiente": "Casual, rápido, informal",
+    "destaques": ["Smash burguer", "Batata rústica", "Milkshake"],
+    "restricoes": ["Opção de hambúrguer vegetariano"]
+  },
+  {
+    "nome": "Beijupirá Olinda / Recife Antigo (Paço Alfândega)",
+    "bairro": "Recife Antigo",
+    "culinaria": "Frutos do Mar / Contemporânea",
+    "faixa_preco": "$$$ (R$ 110 - R$ 170)",
+    "ambiente": "Turístico, agradável, histórico",
+    "destaques": ["Peixe com crosta de castanha", "Camarão tropical"],
+    "restricoes": ["Opções sem lactose sob consulta"]
+  }
+]
